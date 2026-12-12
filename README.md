@@ -1,75 +1,36 @@
-# React + TypeScript + Vite
+# Portfolio (CEDT Year 1)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio site of Tanapan Macmyaraxa, Chulalongkorn University. A single page with contact links and the projects I have worked on.
 
-Currently, two official plugins are available:
+Built with React, TypeScript, Tailwind CSS and Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Featured projects
 
-## React Compiler
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Cwenda](https://github.com/atsuiiw/cwenda-2.0) | Self-hosted calendar web app, with optional MyCourseVille assignment import | TypeScript, React, Express, PostgreSQL |
+| [Kit2Code Frontend](https://github.com/Kit2Code/website) | Frontend for a competitive programming grader, built in a 2-person team | JavaScript, React, Tailwind CSS |
+| [Xpensive](https://github.com/atsuiiw/Xpensive) | Income and expense tracker with filtering, sorting and tags | JavaScript, React, Express, PostgreSQL |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
 
-## Expanding the ESLint configuration
+Requires [Node.js](https://nodejs.org) and npm.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```sh
+git clone https://github.com/atsuiiw/Portfolio-CEDT-Year-1.git
+cd Portfolio-CEDT-Year-1
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the dev server |
+| `npm run build` | Type-check and build to `dist/` |
+| `npm run preview` | Serve the production build locally |
+| `npm run lint` | Run ESLint |
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Adding a project
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+1. Put screenshots in `src/assets/images/` and import them in `src/components/Projects.tsx`.
+2. Add an entry to the `projectDetails` array in the same file. Its fields are defined in `src/components/interface/project.interface.ts`; use `null` for `preview` or any `tech_stack` group except `language` that doesn't apply.
