@@ -20,10 +20,10 @@ export function Projects() {
     if (element === null || element.length === 0) return null;
 
     return (
-      <div className="flex gap-2 ">
+      <div className="flex gap-2 flex-wrap">
         <div className="font-bold"> {name} : </div>
         {element.map((temp, index) => (
-          <div key={temp}>
+          <div key={temp} className="text-base">
             {" "}
             {temp}
             {index < element.length - 1 && ", "}{" "}
@@ -38,14 +38,18 @@ export function Projects() {
       <>
         <div
           key={key}
-          className="w-5xl max-w-10/12 text-white mb-10 mx-auto bg-slate-800 px-20 py-16 rounded-lg shadow-xl/30"
+          className="w-5xl max-w-10/12 text-white mb-10 mx-auto bg-slate-800 px-10 py-8 md:px-20 md:py-16 rounded-lg shadow-xl/30"
         >
           <div className="flex justify-between mb-5">
-            <h1 className="text-4xl font-bold mb-1"> {item.name} </h1>
+            <h1 className="text-xl md:text-3xl font-bold mb-1">
+              {" "}
+              {item.name}{" "}
+            </h1>
             <a
               href={item.link}
               target="_blank"
               className="
+                md:text-md text-sm
                 text-sky-200 self-center duration-100 hover:bg-slate-200 px-3 py-2 rounded-md
                 border-2 hover:border-0 hover:text-slate-900
               "
@@ -137,6 +141,10 @@ export function Projects() {
 
   return (
     <>
+      <h1 className="text-4xl md:text-6xl text-white font-bold mb-20 mx-auto text-center">
+        {" "}
+        Projects{" "}
+      </h1>
       <div className="grid grid-cols-1 select-text">
         {projectDetails.map((item, key) => ITEM(item, key))}
       </div>
