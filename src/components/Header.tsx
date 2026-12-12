@@ -17,7 +17,10 @@ export function Header() {
               Portfolio{" "}
             </h1>
             <h2 className="text-4xl mb-2"> Tanapan Macmyaraxa </h2>
-            <h2 className="text-2xl mb-5 text-pink-200"> Chulalongkorn University </h2>
+            <h2 className="text-2xl mb-5 text-pink-200">
+              {" "}
+              Chulalongkorn University{" "}
+            </h2>
             <div>
               <a
                 className={linkClass}

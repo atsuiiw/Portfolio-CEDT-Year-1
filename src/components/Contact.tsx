@@ -1,7 +1,7 @@
 import linkedinIcon from "../assets/linkedin.png";
 import githubIcon from "../assets/github.png";
 import instagramIcon from "../assets/instagram.png";
-import facebookIcon from "../assets/facebook.png"
+import facebookIcon from "../assets/facebook.png";
 
 export function Contact() {
   const iconClass: string = `
@@ -25,17 +25,24 @@ export function Contact() {
         </span>{" "}
       </h1>
       <div className="flex gap-5 justify-center mb-10">
-        <a href="https://www.linkedin.com/in/tanapan-macmyraxa/" target="_blank">
-            <img onClick={() => console.log("hello")} className={iconClass} src={linkedinIcon} />
+        <a
+          href="https://www.linkedin.com/in/tanapan-macmyraxa/"
+          target="_blank"
+        >
+          <img
+            onClick={() => console.log("hello")}
+            className={iconClass}
+            src={linkedinIcon}
+          />
         </a>
         <a href="https://www.github.com/atsuiiw/" target="_blank">
-            <img className={iconClass} src={githubIcon} />
+          <img className={iconClass} src={githubIcon} />
         </a>
         <a href="https://www.instagram.com/import_.pan/" target="_blank">
-            <img className={iconClass} src={instagramIcon} />
+          <img className={iconClass} src={instagramIcon} />
         </a>
         <a href="https://www.facebook.com/pan.wgo.7/" target="_blank">
-            <img className={iconClass} src={facebookIcon} />
+          <img className={iconClass} src={facebookIcon} />
         </a>
       </div>
       <h2 className="text-center text-slate-200 mb-20 text-md"> @atsuiiw </h2>
