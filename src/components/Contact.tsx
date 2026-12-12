@@ -16,7 +16,7 @@ export function Contact() {
         {" "}
         Contact{" "}
       </h1>
-      <h1 className="text-center text-2xl text-white mb-10">
+      <h1 className="text-center text-xl md:text-2xl text-white mb-10">
         {" "}
         ✉️ :{" "}
         <span className="text-pink-200 underline underline-offset-4">

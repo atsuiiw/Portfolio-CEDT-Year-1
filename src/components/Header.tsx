@@ -24,14 +24,6 @@ export function Header() {
             <div>
               <a
                 className={linkClass}
-                href="tanapan.contact@gmail.com"
-                target="_blank"
-              >
-                {" "}
-                Email ⋅{" "}
-              </a>
-              <a
-                className={linkClass}
                 href="https://www.linkedin.com/in/tanapan-macmyraxa/"
                 target="_blank"
               >
@@ -40,7 +32,15 @@ export function Header() {
               </a>
               <a
                 className={linkClass}
-                href="https://www.instagram.com/import_.pan"
+                href="https://www.github.com/atsuiiw/"
+                target="_blank"
+              >
+                {" "}
+                Github ⋅{" "}
+              </a>
+              <a
+                className={linkClass}
+                href="https://www.instagram.com/import_.pan/"
                 target="_blank"
               >
                 {" "}
@@ -48,19 +48,11 @@ export function Header() {
               </a>
               <a
                 className={linkClass}
-                href="https://www.discord.com/users/501235238693896192"
+                href="https://www.facebook.com/pan.wgo.7/"
                 target="_blank"
               >
                 {" "}
-                Discord ⋅{" "}
-              </a>
-              <a
-                className={linkClass}
-                href="https://line.me/ti/p/zzrenze"
-                target="_blank"
-              >
-                {" "}
-                Line{" "}
+                Facebook{" "}
               </a>
             </div>
           </div>
