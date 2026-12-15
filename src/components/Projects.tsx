@@ -38,7 +38,7 @@ export function Projects() {
       <>
         <div
           key={key}
-          className="w-5xl max-w-10/12 text-white mb-10 mx-auto bg-slate-800 px-10 py-8 md:px-20 md:py-16 rounded-lg shadow-xl/30"
+          className="w-5xl md:max-w-10/12 max-w-11/12 text-white mb-10 mx-auto bg-slate-800 px-10 py-8 md:px-20 md:py-16 rounded-lg shadow-xl/30"
         >
           <div className="flex justify-between mb-5">
             <h1 className="text-xl md:text-3xl font-bold mb-1">

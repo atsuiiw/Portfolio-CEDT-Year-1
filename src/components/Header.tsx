@@ -1,6 +1,6 @@
 import icon from "../assets/atsuiiw.png";
 import irlImg from "../assets/irlImg.jpg";
-import { contacts } from "../contacts/contacts";
+import { contacts } from "../data/contacts";
 import resume from "../assets/resume.pdf";
 import { useState } from "react";
 

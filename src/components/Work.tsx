@@ -26,15 +26,15 @@ export function Work() {
               {" "}
               {element.title}{" "}
             </div>
-            <div className="hidden md:block text-xl text-slate-200">
+            <div className="hidden md:block text-slate-200 self-center">
               {" "}
               {element.duration.start} - {element.duration.end}{" "}
             </div>
           </div>
-          <div className="text-xl text-slate-200 mb-3"> {element.role} </div>
-          <div className="md:hidden block text-xl text-slate-200 mb-2">
+          <div className="text-xl text-slate-200 md:mb-3 mb-1"> {element.role} </div>
+          <div className="md:hidden block text-md text-red-200 mb-2">
             {" "}
-            ( {element.duration.start} - {element.duration.end} )
+            {element.duration.start} - {element.duration.end}
           </div>
           <div className="text-lg text-slate-200">{element.note}</div>
         </div>

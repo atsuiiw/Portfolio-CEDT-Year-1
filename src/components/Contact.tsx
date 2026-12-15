@@ -1,4 +1,4 @@
-import { contacts } from "../contacts/contacts";
+import { contacts } from "../data/contacts";
 
 export function Contact() {
   const iconClass: string = `
